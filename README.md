@@ -1,5 +1,11 @@
 # Today Card
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="today-card — Today Card — one card for the day: your date, one intention, one task and a streak. Offline, no accounts." width="100%">
+</p>
+<!-- visual:end -->
+
 <!-- shot:start -->
 
 ![Screenshot](docs/shot.png)
@@ -9,7 +15,6 @@
 [![live](https://img.shields.io/badge/live-online-22c55e)](https://drsamonline.github.io/today-card/)
 [![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-blue)](LICENSE)
 [![download](https://img.shields.io/github/v/release/drsamonline/today-card
-
 
 **One card for the day.** Your date, one intention, one task, and a streak — and every card you
 have written, listed underneath so you can open it again. Write on Monday, read it on Tuesday.
