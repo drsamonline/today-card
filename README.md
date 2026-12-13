@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="today-card — Today Card — one card for the day: your date, one intention, one task and a streak. Offline, no accounts." width="100%">
+  <img src="assets/readme/card.svg" alt="today-card: Today Card - one card for the day: your date, one intention, one task and a streak. Offline, no accounts." width="100%">
 </p>
 <!-- visual:end -->
 
